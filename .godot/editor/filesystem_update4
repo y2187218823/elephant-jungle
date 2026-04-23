@@ -1,0 +1,5 @@
+res://Scenes/Gem.tscn
+res://Scripts/EnvironmentGenerator.gd
+res://Scripts/GemSpawner.gd
+res://Scripts/Gem.gd
+res://Scripts/UIManager.gd
